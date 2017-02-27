@@ -35,6 +35,7 @@ Add dependency in model `build.gradle`
 
 `
 Bitmap bitmap;
+
 MagicImage.gaussianBlur(bitmap);
 `
 Default radius is 32, you can change this by call 
@@ -42,5 +43,6 @@ Default radius is 32, you can change this by call
 `
 Bitmap bitmap;
 int radius = 24;
+
 MagicImage.gaussianBlur(bitmap, radius);
 `
